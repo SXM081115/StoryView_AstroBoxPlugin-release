@@ -4,7 +4,9 @@
 
 在 AstroBox 中搜索《明日方舟》剧情，按段或整章选取，再批量发送到手环和手表。需要支持 API Level 4 的 AstroBox，以及已安装「方舟剧情」阅读器的 Vela 设备。
 
-**[下载插件 v0.3.0](https://raw.githubusercontent.com/SXM081115/StoryView_AstroBoxPlugin-release/refs/heads/main/dist/StoryView-v4.abp)**　·　**[下载剧情资源包（夸克网盘）](https://pan.quark.cn/s/b6c8198f2568)**　·　[文件校验值](SHA256SUMS)
+**[下载插件 v0.3.1](https://raw.githubusercontent.com/SXM081115/StoryView_AstroBoxPlugin-release/refs/heads/main/dist/StoryView-v4.abp)**　·　**[下载剧情资源包（夸克网盘）](https://pan.quark.cn/s/b6c8198f2568)**　·　[文件校验值](SHA256SUMS)
+
+**升级提示**　0.3.1 已移除对新版持久化存储接口的依赖，支持旧版 AstroBox API Level 4。从 0.3.0 升级后，请重新导入需要的 `.bin` 文件。已发送到手环或手表的章节无需重发。
 
 ## 选择资源包
 
@@ -36,6 +38,6 @@
 
 ## 权限与存储
 
-插件使用 `device` 获取可选设备，使用 `register_interconnect_recv` 和 `interconnect` 与阅读器通信。资源包在本地校验并保存。清除插件数据后需重新导入。插件不向外部服务器上传剧情、设备信息或阅读记录。只有用户点击下载按钮时才会通过系统打开夸克分享页。
+插件使用 `device` 获取可选设备，使用 `register_interconnect_recv` 和 `interconnect` 与阅读器通信。资源包在本地校验，副本保存在插件安装目录。请保留下载的原文件，更新或重装插件后可能需要重新导入。插件不向外部服务器上传剧情、设备信息或阅读记录。只有用户点击下载按钮时才会通过系统打开夸克分享页。
 
 本仓库只发布 AstroBox 插件及展示图片。配套 Vela 阅读器包名为 `com.sxm.arknights.storyview`，需另行安装。剧情与游戏美术资料来自[PRTS 剧情一览](https://prts.wiki/w/剧情一览)及其引用的素材，相关内容归原权利人所有。本项目为非官方阅读工具。
