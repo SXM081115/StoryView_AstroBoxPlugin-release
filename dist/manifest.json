@@ -1,0 +1,15 @@
+{
+  "id": "com.sxm.arknights.storyview.sync",
+  "name": "方舟剧情 · 档案终端",
+  "author": "SXM",
+  "version": "0.3.0",
+  "description": "手动导入任意 StoryView 资源包，按章节浏览、搜索并批量下发到 Vela 阅读器。",
+  "website": "https://github.com/SXM081115/StoryView_AstroBoxPlugin-release",
+  "entry": "plugin.wasm",
+  "icon": "icon.png",
+  "api_level": 4,
+  "wasi_version": 3,
+  "permissions": ["device", "register_interconnect_recv", "interconnect"],
+  "storage_dirs": true,
+  "additional_files": []
+}
